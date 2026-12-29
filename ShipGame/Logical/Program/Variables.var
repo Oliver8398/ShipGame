@@ -1,0 +1,32 @@
+VAR
+	Randi : NumberGen; (*Variable for the number generator*)
+	P1 : ARRAY[0..9,0..9] OF BF_State := [100(EMPTY)]; (*2D array [10][10] containing BF_State (Playing board for player 1, or PLC if PVE)*)
+	p2 : ARRAY[0..9,0..9] OF BF_State := [100(EMPTY)]; (*2D array [10][10] containing BF_State (Playing board for player 2)*)
+	ShipManager : FB_ShipManager;
+	ShipLenghts : ARRAY[0..4] OF INT := [5,4,2(3),2];
+	ShipIndex : INT := 0;
+	Spawning : BOOL := TRUE;
+	DonePlacing : BOOL := FALSE;
+	tcpState : TCPSTATE;
+	tcpOpen : TcpOpen;
+	tcpServer : TcpServer;
+	tcpRecv : TcpRecv;
+	tcpCloseClnt : TcpClose;
+	tcpCloseServ : TcpClose;
+	tcpSend : TcpSend;
+	msgRecv : STRING[400];
+	msgSend : STRING[700];
+	RowNumStr : STRING[4];
+	CellStr : STRING[4];
+	x : INT;
+	y : INT;
+	mainState : MAINSTATE;
+	posCR : INT;
+	cmdQUIT : BOOL;
+	cmdPVE : BOOL;
+	cmdPVP : BOOL;
+	cmdHELP : BOOL;
+	cmdINFO : BOOL;
+	introTimer : TON;
+	introStep : INT;
+END_VAR

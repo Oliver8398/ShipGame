@@ -1,8 +1,4 @@
-
 VAR
-
-END_VAR
-
-VAR CONSTANT
-
+	New_Variable1 : USINT;
+	New_Variable : USINT;
 END_VAR

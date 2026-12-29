@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="4.12.10.39"?>
+<ConfigInfo xmlns="http://br-automation.co.at/AS/BuildInfo">
+  <TaskClass
+    Name="Cyclic#1" />
+  <TaskClass
+    Name="Cyclic#2" />
+  <TaskClass
+    Name="Cyclic#3" />
+  <TaskClass
+    Name="Cyclic#4">
+    <Task
+      Name="Program"
+      Disable="false"
+      Source="Program"
+      Language="IEC">
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\Main.st.var" />
+      <File
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\Types.typ" />
+      <File
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\Variables.var" />
+      <File
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\LocalFunctions.fun" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\NumberGen.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\FB_FitCheck.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\FB_ShipSpawner.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\FB_ShipManager.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_TCP_STATE.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_MENU.st.var" />
+    </Task>
+  </TaskClass>
+  <TaskClass
+    Name="Cyclic#5" />
+  <TaskClass
+    Name="Cyclic#6" />
+  <TaskClass
+    Name="Cyclic#7" />
+  <TaskClass
+    Name="Cyclic#8" />
+</ConfigInfo>
