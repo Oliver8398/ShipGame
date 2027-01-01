@@ -1,94 +1,95 @@
 
-{REDUND_ERROR} FUNCTION_BLOCK NumberGen (*Generates pseudo random numbers (Used in other functions/logic)*) (*$GROUP=User,$CAT=User,$GROUPICON=User.png,$CATICON=User.png*)
+{REDUND_OK} FUNCTION_BLOCK Random (*Generates pseudo-random numbers*)
+	VAR_INPUT
+		Seed : {REDUND_UNREPLICABLE} UINT;
+		MaxValue : UINT;
+	END_VAR
 	VAR_OUTPUT
-		RandX : INT; (*Pseudo random value for X*)
-		RandY : INT; (*Pseudo random value for Y*)
+		Value : UINT;
 	END_VAR
 	VAR
-		X : INT := 0; (*Starting value for X*)
-		Y : INT := 40; (*Starting value for Y*)
-		M : INT := 256; (*Modulus constant, part of function *)
-		C : INT := 7; (*Constant, part of function (Prime number)*)
-		A : INT := 5; (*Constant, part of function (Multiply factor)*)
-		Maks : INT := 10; (*Sets an upper limit, for both outputs (Meaning output can not be bigger than 9)*)
-	END_VAR
-	VAR_OUTPUT
-		RandDir : INT;
+		A : UINT := 338;
+		C : UINT := 213;
+		M : UINT := 1453;
 	END_VAR
 END_FUNCTION_BLOCK
 
-{REDUND_ERROR} FUNCTION_BLOCK FB_FitCheck (*Checks if the ship fits within the array limit, also checks for overlaping ships.*) (*$GROUP=User,$CAT=User,$GROUPICON=User.png,$CATICON=User.png*)
+FUNCTION ClearBoard : BOOL (*Clears the board*)
 	VAR_INPUT
-		PosX : INT; (*X coordinates in the array*)
-		PosY : INT; (*Y coordinates in the array*)
-		ShipLength : INT; (*lenght a ship*)
-	END_VAR
-	VAR_OUTPUT
-		FitUp : BOOL; (*Bool for corresponding direction, if true then a ship fits*)
-		FitDown : BOOL; (*Bool for corresponding direction, if true then a ship fits*)
-		FitRight : BOOL; (*Bool for corresponding direction, if true then a ship fits*)
-		FitLeft : BOOL; (*Bool for corresponding direction, if true then a ship fits*)
-	END_VAR
-	VAR_IN_OUT
-		Board : ARRAY[0..9,0..9] OF BF_State; (*Array where elements will be checked*)
+		player : REFERENCE TO PlayerData;
 	END_VAR
 	VAR
-		i : INT; (*Used in for loops, nothing else*)
-		blocked : BOOL; (*Bool used for setting a direction as blocked*)
-		dy : INT; (*Direction of y-axis*)
-		dx : INT; (*Direction of x-axis*)
-		endX : INT; (*The opposite ending of a ship on the X axis*)
-		endY : INT; (*The opposite ending of a ship on the Y axis*)
-		fits : ARRAY[0..3] OF BOOL := [4(FALSE)]; (*Array of booleans, used to store the vaule of each direction as an output*)
-		dir : INT; (*Dir, stores the vaules needed to change direction*)
+		i : USINT;
+		j : USINT;
 	END_VAR
-END_FUNCTION_BLOCK
+END_FUNCTION
 
-FUNCTION_BLOCK FB_ShipSpawner
+FUNCTION PlaceShip : BOOL (*Places ships, when given cords and if path is clear*)
 	VAR_INPUT
-		PosX : INT;
-		PosY : INT;
-		ShipLength : INT;
-		FitRight : BOOL;
-		FitLeft : BOOL;
-		FitUp : BOOL;
-		FitDown : BOOL;
-		RandVal : INT;
-	END_VAR
-	VAR_OUTPUT
-		Placed : BOOL;
-	END_VAR
-	VAR_IN_OUT
-		Board : ARRAY[0..9,0..9] OF BF_State;
+		player : REFERENCE TO PlayerData;
+		vertical : BOOL;
+		posX : USINT;
+		posY : USINT;
+		length : USINT;
 	END_VAR
 	VAR
-		validDirs : ARRAY[0..3] OF INT;
-		validCount : INT;
-		randIdx : INT;
-		chosenDir : INT;
-		dx : INT;
-		dy : INT;
-		i : INT;
+		i : USINT;
 	END_VAR
-END_FUNCTION_BLOCK
+END_FUNCTION
 
-FUNCTION_BLOCK FB_ShipManager
+FUNCTION ShootAt : BOOL (*Shoots at cords, unless same place has allready ben shoot at*)
 	VAR_INPUT
-		Execute : BOOL;
-		PosX : INT;
-		PosY : INT;
-		ShipLength : INT;
-		RandVal : INT;
+		board : REFERENCE TO ARRAY[0..9,0..9] OF FIELDSTATE;
+		posX : USINT;
+		posY : USINT;
 	END_VAR
-	VAR_OUTPUT
-		Done : BOOL;
-		Failed : BOOL;
-	END_VAR
-	VAR_IN_OUT
-		Board : ARRAY[0..9,0..9] OF BF_State;
+END_FUNCTION
+
+{REDUND_OK} FUNCTION BOARD_TO_STRING : BOOL (*TODO: shorten current explanation*)
+	VAR_INPUT
+		IN : REFERENCE TO ARRAY[0..9,0..9] OF FIELDSTATE;
+		OUT : REFERENCE TO STRING[2000];
 	END_VAR
 	VAR
-		fitCheck : FB_FitCheck;
-		shipSpawner : FB_ShipSpawner;
+		i : USINT;
+		j : USINT;
+		rowStr : STRING[4];
 	END_VAR
-END_FUNCTION_BLOCK
+END_FUNCTION
+
+FUNCTION PlaceShipRandom : BOOL (*Places ships for the bot*)
+	VAR_INPUT
+		player : REFERENCE TO PlayerData;
+		randGenerator : REFERENCE TO Random;
+		length : USINT;
+	END_VAR
+	VAR
+		X : USINT;
+		Y : USINT;
+		Vertical : BOOL;
+	END_VAR
+END_FUNCTION
+
+FUNCTION GAME_TO_STRING : BOOL (*Formats a single 10x10 board. TODO FINISH COLLORS*)
+	VAR_INPUT
+		ownBoard : REFERENCE TO ARRAY[0..9,0..9] OF FIELDSTATE;
+		enemyBoard : REFERENCE TO ARRAY[0..9,0..9] OF FIELDSTATE;
+		string : REFERENCE TO STRING[700];
+	END_VAR
+	VAR
+		i : USINT;
+		j : USINT;
+		rowStr : STRING[4];
+	END_VAR
+END_FUNCTION
+
+FUNCTION CheckPlayerState : USINT (*Counts hits on each active ship*)
+	VAR_INPUT
+		player : REFERENCE TO PlayerData;
+	END_VAR
+	VAR
+		i : USINT;
+		j : USINT;
+		hits : USINT;
+	END_VAR
+END_FUNCTION

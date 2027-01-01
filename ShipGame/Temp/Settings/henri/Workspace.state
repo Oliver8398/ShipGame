@@ -1,10 +1,31 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <?AutomationStudio FileVersion="4.9"?>
 <State Top="0" Left="0" Width="0" Height="0" WindowState="Normal" xmlns="http://br-automation.co.at/AS/State">
-  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\NumberGen.st" CaretLine="12" CaretColumn="22" FirstVisibleLine="1">
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\Main.st" CaretLine="4" CaretColumn="2" FirstVisibleLine="1">
     <Bookmarks />
   </TextEdit>
-  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\Main.st" CaretLine="28" CaretColumn="32" FirstVisibleLine="1">
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\A_TCP_STATE.st" CaretLine="4" CaretColumn="52" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\A_MENU.st" CaretLine="11" CaretColumn="57" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\A_PVE.st" CaretLine="28" CaretColumn="20" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\A_MenuChoice.st" CaretLine="11" CaretColumn="31" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\A_banner.st" CaretLine="1" CaretColumn="1" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\A_FakeIntro.st" CaretLine="1" CaretColumn="1" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\Utility.st" CaretLine="2" CaretColumn="22" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\Action.st" CaretLine="30" CaretColumn="13" FirstVisibleLine="19">
     <Bookmarks />
   </TextEdit>
 </State>

@@ -1,30 +1,44 @@
 
 TYPE
+	Coordinate : 	STRUCT
+		X : USINT;
+		Y : USINT;
+	END_STRUCT;
+	FIELDSTATE : 
+		(
+		FIELDSTATE_SHIP,
+		FIELDSTATE_EMPTY,
+		FIELDSTATE_HIT,
+		FIELDSTATE_MISS
+		);
 	MAINSTATE : 
 		(
-		Menu,
+		MENU,
+		PVE,
 		Placer_skib_spiller_1,
 		Placer_skib_spiller_2,
-		Spiller_1_skyd,
-		Spiller_2_skyd,
-		Vis_vinder
+		SHOOTING,
+		SCORE,
+		PVP
 		);
-	dir : 	STRUCT 
+	PlayerData : 	STRUCT 
+		board : ARRAY[0..9,0..9]OF FIELDSTATE;
+		lastHit : Coordinate;
+		ships : ARRAY[0..4]OF Ship;
 	END_STRUCT;
-	BF_State : 
-		( (*Battlefield state, assigns elements in the array. (Used to create the playing-board, where ships will be placed, shots will be missed and ships will be hit)*)
-		SHIP, (*This spot contains a ship*)
-		EMPTY, (*This spot is empty*)
-		HIT, (*A ship has been hit here*)
-		MISS (*An empty spot was shot at, resulting in a miss. *)
-		);
+	Ship : 	STRUCT 
+		Position : Coordinate;
+		Length : USINT;
+		Vertical : BOOL;
+		Dead : BOOL;
+	END_STRUCT;
 	TCPSTATE : 
 		(
 		TCPSTATE_OPEN_SOCKET,
 		TCPSTATE_WAIT4CONNECTION,
+		TCPSTATE_INTRO,
 		TCPSTATE_RECEIVE,
 		TCPSTATE_SEND,
-		TCPSTATE_CLOSE,
-		TCPSTATE_INTRO
+		TCPSTATE_CLOSE
 		);
 END_TYPE

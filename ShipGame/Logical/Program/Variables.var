@@ -1,32 +1,38 @@
 VAR
-	Randi : NumberGen; (*Variable for the number generator*)
-	P1 : ARRAY[0..9,0..9] OF BF_State := [100(EMPTY)]; (*2D array [10][10] containing BF_State (Playing board for player 1, or PLC if PVE)*)
-	p2 : ARRAY[0..9,0..9] OF BF_State := [100(EMPTY)]; (*2D array [10][10] containing BF_State (Playing board for player 2)*)
-	ShipManager : FB_ShipManager;
-	ShipLenghts : ARRAY[0..4] OF INT := [5,4,2(3),2];
-	ShipIndex : INT := 0;
-	Spawning : BOOL := TRUE;
-	DonePlacing : BOOL := FALSE;
-	tcpState : TCPSTATE;
-	tcpOpen : TcpOpen;
-	tcpServer : TcpServer;
-	tcpRecv : TcpRecv;
-	tcpCloseClnt : TcpClose;
-	tcpCloseServ : TcpClose;
-	tcpSend : TcpSend;
-	msgRecv : STRING[400];
-	msgSend : STRING[700];
-	RowNumStr : STRING[4];
-	CellStr : STRING[4];
-	x : INT;
-	y : INT;
-	mainState : MAINSTATE;
-	posCR : INT;
-	cmdQUIT : BOOL;
-	cmdPVE : BOOL;
-	cmdPVP : BOOL;
-	cmdHELP : BOOL;
-	cmdINFO : BOOL;
-	introTimer : TON;
-	introStep : INT;
+	Spawning : BOOL; (*BOOL indicating the bot is currently placing its ships randomly.*)
+	randGen : Random; (*Pseudo-random number generator used for bot ship placement and shooting.*)
+	P1 : PlayerData; (*Player 1 Complete game state (board, lastHit, ships)*)
+	P2 : PlayerData; (*Player 2/bot Complete game state (board, lastHit, ships)*)
+	ShipLenghts : ARRAY[0..4] OF USINT := [5,4,2(3),2]; (*Array that contains the lenghts of the 5 ships *)
+	ShipIndex : INT := 0; (*Index tracking which of the 5 ships is  being placed)
+	*)
+	DonePlacing : BOOL := FALSE; (*BOOL, (TRUE when all ships have been placed)*)
+	tcpState : TCPSTATE; (*Current state of the TCP server state machine*)
+	tcpOpen : TcpOpen; (*Listens for and accepts an incoming client connection (PuTTY)*)
+	tcpServer : TcpServer; (*Listens for client on putty*)
+	tcpRecv : TcpRecv; (*Reads incoming messages from the client*)
+	tcpCloseClnt : TcpClose; (*Closes the clent conntions*)
+	tcpCloseServ : TcpClose; (*Closes the server*)
+	tcpSend : TcpSend; (*Send outgoing strings to the client*)
+	msgRecv : STRING[400]; (*Buffer holding raw incomning text*)
+	msgSend : STRING[2000]; (*Buffer holding outgoing text*)
+	boardStr : STRING[700]; (*buffer used to render the board strings*)
+	RowNumStr : STRING[4]; (*Small buffer used to convert numbers (ship length or row index) to text*)
+	placeX : INT; (*X cords for ship placement*)
+	placeY : INT; (*Y cords for ship placement*)
+	placeDir : INT; (*Direction the ship will face when player placing ships *)
+	shootX : INT; (*X cords to shoot at*)
+	shootY : INT; (*y coods to shoot at*)
+	cmdPlace : BOOL; (*BOOL, set when a valid ship placement command is received*)
+	cmdShoot : BOOL; (*BOOL set when a valid shooting command is received.
+mainState*)
+	mainState : MAINSTATE; (*Current phase of the overall game*)
+	posCR : INT; (*Position of the carriage return ($R) used to strip line endings from PuTTY input*)
+	cmdQUIT : BOOL; (*BOOL returns to the menu and close the client connection*)
+	cmdPVE : BOOL; (*BOOL starts Player vs bot*)
+	cmdPVP : BOOL; (*BOOL starts PVP*)
+	cmdHELP : BOOL; (*Bool starts help*)
+	cmdINFO : BOOL; (*Bool starts INFO*)
+	introTimer : TON; (*Timer used for the fake intro*)
+	introStep : INT; (*Used to decide the order of the fake intro*)
 END_VAR

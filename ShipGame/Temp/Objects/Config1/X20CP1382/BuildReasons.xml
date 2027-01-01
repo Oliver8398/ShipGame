@@ -1,23 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BuildReasons>
   <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program\main.st.o">
-    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\logical\program\main.st" differs.
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\logical\program\a_pve.st" differs.
 </BuildReason>
   </Rule>
-  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program\numbergen.st.o">
-    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\logical\program\a_tcp_state.st" differs.
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\arconfig.br">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\physical\config1\hardware.hw" differs.
 </BuildReason>
   </Rule>
-  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program\fb_fitcheck.st.o">
-    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\logical\program\a_tcp_state.st" differs.
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\ashwac.br">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\physical\config1\hardware.hw" differs.
 </BuildReason>
   </Rule>
-  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program\fb_shipspawner.st.o">
-    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\logical\program\a_tcp_state.st" differs.
-</BuildReason>
-  </Rule>
-  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program\fb_shipmanager.st.o">
-    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\logical\program\a_tcp_state.st" differs.
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program\utility.st.o">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\logical\program\a_pve.st" differs.
 </BuildReason>
   </Rule>
   <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program\_bur_pvdef.st.o">
@@ -34,6 +30,22 @@
   </Rule>
   <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program.br">
     <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\program\program.ox" differs.
+</BuildReason>
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\iomap.br">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\physical\config1\hardware.hw" differs.
+</BuildReason>
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\sysconf.br">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\physical\config1\hardware.hw" differs.
+</BuildReason>
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\asfw.br">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\physical\config1\hardware.hw" differs.
+</BuildReason>
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1382\ashwd.br">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\physical\config1\hardware.hw" differs.
 </BuildReason>
   </Rule>
   <Rule ID="#cpu_tp.mak">

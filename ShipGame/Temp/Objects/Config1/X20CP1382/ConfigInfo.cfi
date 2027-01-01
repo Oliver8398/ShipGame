@@ -23,17 +23,21 @@
       <File
         Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Logical\Program\LocalFunctions.fun" />
       <InternalFile
-        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\NumberGen.st.var" />
-      <InternalFile
-        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\FB_FitCheck.st.var" />
-      <InternalFile
-        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\FB_ShipSpawner.st.var" />
-      <InternalFile
-        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\FB_ShipManager.st.var" />
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\Utility.st.var" />
       <InternalFile
         Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_TCP_STATE.st.var" />
       <InternalFile
         Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_MENU.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_PVE.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_MenuChoice.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_banner.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_FakeIntro.st.var" />
+      <InternalFile
+        Path="C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Objects\Config1\X20CP1382\Program\A_Shooting.st.var" />
     </Task>
   </TaskClass>
   <TaskClass

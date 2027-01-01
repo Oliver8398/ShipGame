@@ -1,0 +1,18 @@
+Fri Jan  1 23:24:17 2027
+COPYRIGHT (C) B&R Industrial Automation GmbH
+
+Fri Jan  1 23:24:17 2027
+No ARsim registration found!
+
+Fri Jan  1 23:24:17 2027
+InstanceName: 00000c05d652639e
+
+Fri Jan  1 23:24:17 2027
+WorkingDirectory: C:\Users\henri\IdeaProjects\ShipGame\ShipGame\Temp\Simulation\Config1\X20CP1382\
+
+Fri Jan  1 23:24:17 2027
+COMMAND_COLDSTART
+
+Fri Jan  1 23:24:19 2027
+Version: I4.83
+

@@ -1,4 +1,5 @@
 VAR
-	New_Variable1 : USINT;
-	New_Variable : USINT;
+	botTurn : BOOL;
+	botY : USINT;
+	botX : USINT;
 END_VAR

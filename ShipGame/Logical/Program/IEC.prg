@@ -6,12 +6,13 @@
     <File Description="Local data types" Private="true">Types.typ</File>
     <File Description="Local variables" Private="true">Variables.var</File>
     <File Private="true">LocalFunctions.fun</File>
-    <File>NumberGen.st</File>
-    <File>FB_FitCheck.st</File>
-    <File>FB_ShipSpawner.st</File>
-    <File>FB_ShipManager.st</File>
+    <File Description="Utility functions">Utility.st</File>
     <File>A_TCP_STATE.st</File>
     <File>A_MENU.st</File>
     <File>A_PVE.st</File>
+    <File>A_MenuChoice.st</File>
+    <File>A_banner.st</File>
+    <File>A_FakeIntro.st</File>
+    <File>A_Shooting.st</File>
   </Files>
 </Program>

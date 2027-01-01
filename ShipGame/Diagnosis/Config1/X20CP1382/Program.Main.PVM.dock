@@ -1,0 +1,268 @@
+WATCH Ver=2.00 PLCName=PLC1 CPUName=CPU TaskName=Program 
+Position X=0 Y=0 Width=0 Height=0 TabWidth Name=250 Type=0 Scope=0 Force=0 Index=109 ASCIIString=0
+                                    name                                     type force                                                            value level type len format place expand specs
+                                      P1                               PlayerData    0 "                                                               *"    0   24    1    0    1    0         
+                                   P1[0]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[1]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[2]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[3]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[4]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[5]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[6]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[7]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[8]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                   P1[9]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[10]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[11]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[12]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[13]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[14]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[15]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[16]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[17]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[18]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[19]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[20]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[21]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[22]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[23]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[24]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[25]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[26]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[27]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[28]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[29]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[30]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[31]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[32]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[33]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[34]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[35]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[36]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[37]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[38]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[39]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[40]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[41]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[42]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[43]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[44]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[45]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[46]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[47]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[48]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[49]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[50]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[51]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[52]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[53]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[54]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[55]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[56]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[57]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[58]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[59]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[60]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[61]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[62]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[63]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[64]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[65]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[66]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[67]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[68]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[69]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[70]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[71]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[72]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[73]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[74]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[75]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[76]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[77]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[78]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[79]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[80]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[81]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[82]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[83]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[84]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[85]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[86]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[87]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[88]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[89]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[90]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[91]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[92]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[93]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[94]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[95]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[96]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[97]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[98]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                                  P1[99]                                     DINT    0 "                                                               *"    1    4    1   10    1    0 e,0,SHIP
+
+                            tcpCloseClnt                                 TcpClose    0 "                                                               *"    0   24    1    0    1    0         
+                                  enable                                     BOOL    0 "                                                               *"    1    1    1    2    0    0         
+                                   ident                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                     how                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                  status                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                 i_state                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                i_result                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                   i_tmp                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                               mainState                                     DINT    0 "                                                               0"    0    4    1   10    1    0 e,0,MENU
+
+                            tcpCloseServ                                 TcpClose    0 "                                                               *"    0   24    1    0    1    0         
+                                  enable                                     BOOL    0 "                                                               *"    1    1    1    2    0    0         
+                                   ident                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                     how                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                  status                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                 i_state                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                i_result                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                   i_tmp                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                        tcpOPT_REUSEADDR                                    UDINT    0 "                                                               1"    0    7    1   10    0    0         
+                                 tcpOpen                                  TcpOpen    0 "                                                               *"    0   24    1    0    1    0         
+                                  enable                                     BOOL    0 "                                                               *"    1    1    1    2    0    0         
+                                 pIfAddr                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                    port                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                 options                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                  status                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                   ident                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 i_state                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                i_result                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                   i_tmp                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 tcpRecv                                  TcpRecv    0 "                                                               *"    0   24    1    0    1    0         
+                                  enable                                     BOOL    0 "                                                               *"    1    1    1    2    0    0         
+                                   ident                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                   pData                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 datamax                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                   flags                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                  status                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                 recvlen                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 i_state                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                i_result                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                   i_tmp                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 tcpSend                                  TcpSend    0 "                                                               *"    0   24    1    0    1    0         
+                                  enable                                     BOOL    0 "                                                               *"    1    1    1    2    0    0         
+                                   ident                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                   pData                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 datalen                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                   flags                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                  status                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                 sentlen                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 i_state                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                i_result                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                   i_tmp                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                               tcpServer                                TcpServer    0 "                                                               *"    0   24    1    0    1    0         
+                                  enable                                     BOOL    0 "                                                               *"    1    1    1    2    0    0         
+                                   ident                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 backlog                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                 pIpAddr                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                  status                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                               identclnt                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                portclnt                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                 i_state                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                i_result                                     UINT    0 "                                                               *"    1    6    1   10    0    0         
+                                   i_tmp                                    UDINT    0 "                                                               *"    1    7    1   10    0    0         
+                                tcpState                                     DINT    0 "                                                               1"    0    4    1   10    1    0 e,0,TCPS
+
